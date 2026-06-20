@@ -1,0 +1,7 @@
+Menambahkan data buku baru ke database menggunakan endpoint POST /books. Pengujian berhasil dengan status code 201 Created dan data berhasil disimpan.
+
+Mengambil seluruh data buku yang tersedia pada sistem menggunakan endpoint GET /books. Pengujian berhasil dengan status code 200 OK.
+
+Memperbarui data buku berdasarkan ID menggunakan endpoint PUT /books/{id}. Pengujian berhasil dengan status code 200 OK.
+
+Menghapus data buku berdasarkan ID menggunakan endpoint DELETE /books/{id}. Pengujian berhasil dengan status code 200 OK.
